@@ -2,7 +2,19 @@
 
 [English](README.md) | [Español](README.es.md)
 
-[![Buy me a beer](https://img.shields.io/badge/Buy%20me%20a-beer-yellow?logo=buymeacoffee&logoColor=white)](https://buymeacoffee.com/burp)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
+![Platform](https://img.shields.io/badge/Platform-Windows%2064--bit-0078D6)
+[![OpenFX](https://img.shields.io/badge/OpenFX-plugin-orange)](https://openeffects.org)
+[![ComfyUI](https://img.shields.io/badge/ComfyUI-integration-8A2BE2)](https://github.com/Comfy-Org/ComfyUI)
+[![Nuke](https://img.shields.io/badge/Nuke-17-yellow)](https://www.foundry.com/products/nuke-family/nuke)
+[![Natron](https://img.shields.io/badge/Natron-2.5%20%7C%202.6-lightgrey)](https://natrongithub.github.io)
+[![DaVinci Resolve](https://img.shields.io/badge/DaVinci%20Resolve%20Free-21.0.4-red)](https://www.blackmagicdesign.com/products/davinciresolve)
+
+[![Release](https://img.shields.io/github/v/release/burpeando/GenPulseOFX)](https://github.com/burpeando/GenPulseOFX/releases)
+[![Downloads](https://img.shields.io/github/downloads/burpeando/GenPulseOFX/total)](https://github.com/burpeando/GenPulseOFX/releases)
+
+
+[![Invítame una cerveza](https://img.shields.io/badge/Buy%20me%20a-beer-yellow?logo=buymeacoffee&logoColor=white)](https://buymeacoffee.com/burp)
 
 GenPulse is an OpenFX plugin that connects your compositing workflow to
 ComfyUI. Send images or sequences to a ComfyUI workflow and bring the
