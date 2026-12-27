@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="GenPulse connects your compositing tools to ComfyUI workflows.">
+  <meta name="theme-color" content="#070a12">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nova+Mono&display=swap" rel="stylesheet">
+
+  <title>GenPulse — Compositing + ComfyUI</title>
+  <link rel="icon" type="image/png" href="assets/studio.burp.genpulse.GenPulseNode.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark nova-mono-regular" href="#home" aria-label="GenPulse, home"><img class="wordmark-icon" src="assets/studio.burp.genpulse.GenPulseNode.png" alt=""> GenPulse</a>
+      <nav aria-label="Main navigation">
+        <a href="#how-it-works">How it works</a>
+        <a href="#installation">Installation</a>
+        <a href="#developers">Developers</a>
+      </nav>
+      <div class="header-actions"><a class="language" href="es/">ES <span aria-hidden="true">↗</span></a><a class="header-github" href="https://github.com/burpeando/GenPulseOFX">GitHub <span aria-hidden="true">↗</span></a></div>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> OPENFX + COMFYUI</p>
+        <h1>Every generation,<br><span>one pulse away.</span></h1>
+        <p class="hero-description">Connect Nuke, Natron or DaVinci Resolve with ComfyUI. Send images and sequences to your workflows and bring the results back into your project.</p>
+        <div class="button-row">
+          <a class="button primary" href="https://github.com/burpeando/GenPulseOFX/releases">Download GenPulse <span aria-hidden="true">↗</span></a>
+          <a class="button secondary" href="#how-it-works">See how it works <span aria-hidden="true">↓</span></a>
+        </div>
+        <p class="hero-note">Open source · Windows 64-bit · MIT license</p>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-frame">
+          <div class="visual-top"><span><i></i><i></i><i></i></span><span>GENPULSE / CREATIVE BRIDGE</span></div>
+          <img src="assets/genpulse_logo_with_name.png" alt="GenPulse logo with multicolored image waves">
+          <div class="visual-bottom"><span>COMPOSITION</span><span class="signal-line"></span><span>GENERATION</span></div>
+        </div>
+        <span class="visual-label">ONE CONNECTION, MORE POSSIBILITIES <span aria-hidden="true">✳</span></span>
+      </div>
+    </section>
+
+    <div class="compatibility">
+      <div class="container compatibility-inner"><span>BUILT FOR YOUR WORKFLOW</span><strong>NUKE</strong><strong>NATRON</strong><strong>DAVINCI RESOLVE</strong><strong>COMFYUI</strong></div>
+    </div>
+
+    <section class="section container" id="how-it-works">
+      <div class="section-heading"><div><p class="eyebrow">01 / THE WORKFLOW</p><h2>From composition<br><span>to generation.</span></h2></div><p>A connection between your tools, without losing sight of the project you're already working on.</p></div>
+      <div class="steps">
+        <article class="card"><span class="card-number">01 <span>↗</span></span><div class="card-icon cyan" aria-hidden="true">◇</div><h3>Prepare your scene</h3><p>Add a GenPulse node in your host and connect the images you want to use in your workflow.</p></article>
+        <article class="card"><span class="card-number">02 <span>↗</span></span><div class="card-icon violet" aria-hidden="true">✳</div><h3>Open ComfyUI</h3><p>Use <strong>Open in Comfy</strong> to open the workflow. Adjust its controls from the node's <strong>Controls</strong> page.</p></article>
+        <article class="card"><span class="card-number">03 <span>↗</span></span><div class="card-icon coral" aria-hidden="true">↘</div><h3>Keep creating</h3><p>Work with images or sequences and save the result to integrate it into your composition.</p></article>
+      </div>
+      <aside class="notice"><strong>Before opening ComfyUI:</strong> When GenPulse opens a new window, it closes unrelated restored workflow tabs. Unsaved changes in those tabs are discarded; saved files and other active GenPulse node tabs are kept.</aside>
+    </section>
+
+    <section class="section section-tinted" id="installation">
+      <div class="container install-grid">
+        <div><p class="eyebrow">02 / GETTING STARTED</p><h2>Ready to<br><span>connect.</span></h2><p class="section-lead">Everything you need to get started with GenPulse in your compositing environment.</p><a class="text-link" href="https://github.com/burpeando/GenPulseOFX/releases">View available releases <span aria-hidden="true">↗</span></a></div>
+        <div class="install-details">
+          <div class="detail"><span>01</span><div><h3>Check the requirements</h3><p>64-bit Windows, a supported host, and an existing ComfyUI installation. Tested on Windows 11, Nuke 17, Natron 2.5/2.6, and DaVinci Resolve Free 21.0.4.</p></div></div>
+          <div class="detail"><span>02</span><div><h3>Run the installer</h3><p>Download it from <a href="https://github.com/burpeando/GenPulseOFX/releases">GitHub Releases</a>, if available. It requires administrator permission and asks for your hosts and ComfyUI folder. It can install the Python dependencies and ComfyUI-ACES-IO; it does not install ComfyUI.</p></div></div>
+          <div class="detail"><span>03</span><div><h3>Restart and get started</h3><p>Restart Nuke, Natron and ComfyUI if they were open. In DaVinci Resolve, open Fusion and run <strong>Workspace &gt; Scripts &gt; GenPulse &gt; genpulse_fusion</strong> once per session.</p></div></div>
+          <p class="compat-note">DaVinci Resolve Free has been tested through version 21.0.4. See the <a href="https://github.com/burpeando/GenPulseOFX/blob/main/README.md">README</a> for current compatibility information.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="developers">
+      <div class="section-heading"><div><p class="eyebrow">03 / FOR DEVELOPERS</p><h2>Made to<br><span>explore.</span></h2></div><p>GenPulse is an open project. Explore the code, build the plugin, or learn about integration with each host.</p></div>
+      <div class="developer-grid">
+        <article class="dev-card"><div class="dev-icon" aria-hidden="true">&lt;/&gt;</div><h3>The code</h3><p>The repository includes the OpenFX plugin, a Python bridge, and a ComfyUI custom node.</p><a class="text-link" href="https://github.com/burpeando/GenPulseOFX">Explore the repository <span aria-hidden="true">↗</span></a></article>
+        <article class="dev-card"><div class="dev-icon" aria-hidden="true">⌘</div><h3>Build and test</h3><p>Build on Windows with CMake and Visual Studio C++ tools; the installer requires Inno Setup 6. The repository includes unit, component, and integration tests.</p><a class="text-link" href="https://github.com/burpeando/GenPulseOFX/blob/main/TECHNICAL.md#build-and-install-on-windows">See build instructions <span aria-hidden="true">↗</span></a></article>
+        <article class="dev-card"><div class="dev-icon" aria-hidden="true">↗</div><h3>Technical documentation</h3><p>Learn about host hooks, the modified OpenFX SDK, configuration, messages, and how to run tests.</p><a class="text-link" href="https://github.com/burpeando/GenPulseOFX/blob/main/TECHNICAL.md">Read technical documentation <span aria-hidden="true">↗</span></a></article>
+      </div>
+    </section>
+
+    <section class="contact-section"><div class="container contact-inner"><div><p class="eyebrow">SAY HELLO</p><h2>Have something<br><span>in mind?</span></h2><p>For questions, ideas, or just to say hello.</p></div><a class="contact-link" href="mailto:info@burp.studio">info@burp.studio <span aria-hidden="true">↗</span></a></div></section>
+  </main>
+  <footer><div class="container footer-inner"><div><a class="wordmark nova-mono-regular" href="#home"><img class="wordmark-icon" src="assets/studio.burp.genpulse.GenPulseNode.png" alt=""> GenPulse</a><p>A Burp Project. Distributed under the MIT license.</p><a class="support-badge" href="https://buymeacoffee.com/burp"><img src="https://img.shields.io/badge/Buy%20me%20a-beer-yellow?logo=buymeacoffee&amp;logoColor=white" alt="Buy me a beer"></a></div><div class="footer-links"><a href="https://github.com/burpeando/GenPulseOFX">GitHub</a><a href="https://github.com/burpeando/GenPulseOFX/blob/main/LICENSE">License</a><a href="mailto:info@burp.studio">Contact</a><a href="es/">Español</a></div></div></footer>
+</body>
+</html>
