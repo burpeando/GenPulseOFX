@@ -1,4 +1,4 @@
-<h1>
+<h1 align="center">
   <img src="resources/studio.burp.genpulse.GenPulseNode.png" alt="" width="48" align="center">
   GenPulseOFX
 </h1>
