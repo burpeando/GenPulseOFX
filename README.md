@@ -10,8 +10,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
 ![Platform](https://img.shields.io/badge/Platform-Windows%2064--bit-0078D6)
 [![OpenFX](https://img.shields.io/badge/OpenFX-plugin-orange)](https://openeffects.org)
-[![ComfyUI](https://img.shields.io/badge/ComfyUI-integration-8A2BE2)](https://github.com/Comfy-Org/ComfyUI)
 
+[![ComfyUI](https://img.shields.io/badge/ComfyUI-integration-8A2BE2)](https://github.com/Comfy-Org/ComfyUI)
 [![Nuke](https://img.shields.io/badge/Nuke-17-yellow)](https://www.foundry.com/products/nuke-family/nuke)
 [![Natron](https://img.shields.io/badge/Natron-2.5%20%7C%202.6-lightgrey)](https://natrongithub.github.io)
 [![DaVinci Resolve](https://img.shields.io/badge/DaVinci%20Resolve%20Free-21.0.4-red)](https://www.blackmagicdesign.com/products/davinciresolve)
