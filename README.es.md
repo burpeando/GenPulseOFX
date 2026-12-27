@@ -25,6 +25,7 @@
 GenPulse es un plugin OpenFX que conecta tu flujo de trabajo de composición con
 ComfyUI. Envía imágenes o secuencias a un workflow de ComfyUI y trae los
 resultados generados de vuelta a tu proyecto.
+Soporta: Natron, Nuke, DavinciResolve up to v21.0.04
 
 ## Hosts compatibles
 
