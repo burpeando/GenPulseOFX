@@ -1,11 +1,7 @@
-<p align="center">
-  <img src="resources/studio.burp.genpulse.GenPulseNode.png" alt="Icono de GenPulseOFX" width="128">
-  <h1 align="center">GenPulse</h1>
-</p>
-
-
-
-# GenPulse
+<h1>
+  <img src="resources/studio.burp.genpulse.GenPulseNode.png" alt="" width="48" align="center">
+  GenPulseOFX
+</h1>
 
 [English](README.md) | [Español](README.es.md)
 
