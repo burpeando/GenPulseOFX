@@ -1,5 +1,7 @@
 # GenPulse
 
+[English](README.md) | [Español](README.es.md)
+
 [![Buy me a beer](https://img.shields.io/badge/Buy%20me%20a-beer-yellow?logo=buymeacoffee&logoColor=white)](https://buymeacoffee.com/burp)
 
 GenPulse is an OpenFX plugin that connects your compositing workflow to
