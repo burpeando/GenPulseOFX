@@ -1,0 +1,25 @@
+{
+  "_comment": "Copy to %LOCALAPPDATA%\\GenPulse\\config.json, or use Settings. New workflows require ComfyUI-ACES-IO and use EXR; upload_format is retained for legacy requests. comfy_input_keep and comfy_output_keep retain recent GenPulse-owned input groups and output runs independently; each defaults to 25. GenPulse_Results is created under results_export_dir, or parent of the host project, or Documents.",
+  "comfy_dir": "D:\\ComfyUI",
+  "comfy_python": "D:\\ComfyUI\\venv\\Scripts\\python.exe",
+  "comfy_url": "http://127.0.0.1:8188",
+  "extra_args": [],
+  "daemon_python": "C:\\Path\\To\\Python\\python.exe",
+  "daemon_src": "D:\\Path\\To\\01_src",
+  "upload_format": "exr",
+  "results_export_dir": "",
+  "comfy_input_keep": 25,
+  "comfy_output_keep": 25,
+  "session_keep": 50,
+  "language": "en",
+  "_language_note": "Set to en or es in Settings. Restart Natron to reload node labels and apply supported daemon status translations. Some status and error messages remain in English.",
+  "sequence_chunk_frames": 32,
+  "sequence_io_pack": "",
+  "color_space_aliases": {
+    "sRGB": ["sRGB", "Output - sRGB", "Output/Output - sRGB"]
+  },
+  "_color_space_note": "color_space_aliases maps a canonical color-space name to ordered, exact host option aliases. If no option matches, Natron's default is kept and GenPulse Status reports the fallback.",
+  "natron_exe": "",
+  "_sequence_note": "Install ComfyUI-ACES-IO for new image and sequence workflows. sequence_io_pack is retained for legacy requests.",
+  "_comfyui_extension": "Copy 01_src/GenPulse to ComfyUI/custom_nodes/GenPulse, or: python -m daemon --install-ext <ComfyUI folder>"
+}

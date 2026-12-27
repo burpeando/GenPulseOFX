@@ -1,0 +1,164 @@
+{
+  "suites": [
+    {
+      "id": "update-check",
+      "layer": "unit",
+      "os": "any",
+      "host": "any",
+      "kind": "ctest",
+      "name": "GenPulseUpdateCheckTests"
+    },
+    {
+      "id": "folders",
+      "layer": "unit",
+      "os": "any",
+      "host": "any",
+      "kind": "ctest",
+      "name": "GenPulseFolderTests"
+    },
+    {
+      "id": "core-cpp",
+      "layer": "unit",
+      "os": "any",
+      "host": "any",
+      "kind": "ctest",
+      "name": "GenPulseCoreTests"
+    },
+    {
+      "id": "status-messages",
+      "layer": "unit",
+      "os": "any",
+      "host": "any",
+      "kind": "ctest",
+      "name": "GenPulseStatusMessagesTests"
+    },
+    {
+      "id": "window-theme",
+      "layer": "unit",
+      "os": "windows",
+      "host": "any",
+      "kind": "ctest",
+      "name": "GenPulseThemeTests"
+    },
+    {
+      "id": "frame-map",
+      "layer": "unit",
+      "os": "any",
+      "host": "any",
+      "kind": "python",
+      "module": "tests.test_frame_map"
+    },
+    {
+      "id": "core",
+      "layer": "component",
+      "os": "any",
+      "host": "any",
+      "kind": "python",
+      "module": "tests.test_core"
+    },
+    {
+      "id": "protocol",
+      "layer": "component",
+      "os": "any",
+      "host": "any",
+      "kind": "python",
+      "module": "tests.test_protocol"
+    },
+    {
+      "id": "session-records",
+      "layer": "component",
+      "os": "any",
+      "host": "any",
+      "kind": "python",
+      "module": "tests.test_session_records"
+    },
+    {
+      "id": "save-result",
+      "layer": "component",
+      "os": "any",
+      "host": "any",
+      "kind": "python",
+      "module": "tests.test_save_result"
+    },
+    {
+      "id": "output-retention",
+      "layer": "component",
+      "os": "any",
+      "host": "any",
+      "kind": "python",
+      "module": "tests.test_output_retention"
+    },
+    {
+      "id": "completed-output",
+      "layer": "component",
+      "os": "any",
+      "host": "any",
+      "kind": "python",
+      "module": "tests.test_completed_output"
+    },
+    {
+      "id": "natron-hook",
+      "layer": "component",
+      "os": "any",
+      "host": "any",
+      "kind": "python",
+      "module": "tests.test_natron_hook"
+    },
+    {
+      "id": "nuke-hook",
+      "layer": "component",
+      "os": "any",
+      "host": "any",
+      "kind": "python",
+      "module": "tests.test_nuke_ecg_driver"
+    },
+    {
+      "id": "fusion-hook",
+      "layer": "component",
+      "os": "any",
+      "host": "any",
+      "kind": "python",
+      "module": "tests.test_fusion_hook"
+    },
+    {
+      "id": "natron-sequence-capture",
+      "layer": "component",
+      "os": "any",
+      "host": "any",
+      "kind": "python",
+      "module": "tests.test_natron_sequence_capture"
+    },
+    {
+      "id": "frontend",
+      "layer": "component",
+      "os": "any",
+      "host": "any",
+      "kind": "node",
+      "script": "tests/test_frontend.cjs"
+    },
+    {
+      "id": "installer",
+      "layer": "component",
+      "os": "windows",
+      "host": "any",
+      "kind": "python",
+      "module": "tests.test_installer"
+    },
+    {
+      "id": "natron-contact-sheet",
+      "layer": "integration",
+      "os": "any",
+      "host": "natron",
+      "kind": "python",
+      "module": "tests.test_natron_contactsheet"
+    },
+    {
+      "id": "nuke-tabs",
+      "layer": "integration",
+      "os": "any",
+      "host": "nuke",
+      "kind": "python",
+      "module": "tests.test_nuke_tabs"
+    }
+  ]
+}

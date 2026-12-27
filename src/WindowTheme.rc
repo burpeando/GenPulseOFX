@@ -1,0 +1,2 @@
+#include <winuser.h>
+121 RT_MANIFEST "WindowTheme.manifest"

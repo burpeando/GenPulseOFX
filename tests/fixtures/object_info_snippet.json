@@ -1,0 +1,40 @@
+{
+  "ImageScaleBy": {
+    "name": "ImageScaleBy",
+    "display_name": "Upscale Image By",
+    "category": "image/upscaling",
+    "output_node": false,
+    "input": {
+      "required": {
+        "image": ["IMAGE"],
+        "upscale_method": [["nearest-exact", "bilinear", "area", "bicubic", "lanczos"]],
+        "scale_by": ["FLOAT", {"default": 1.0, "min": 0.01, "max": 8.0, "step": 0.01}]
+      }
+    },
+    "input_order": {
+      "required": ["image", "upscale_method", "scale_by"]
+    },
+    "output": ["IMAGE"],
+    "output_name": ["IMAGE"],
+    "output_is_list": [false]
+  },
+  "SaveImage": {
+    "name": "SaveImage",
+    "display_name": "Save Image",
+    "category": "image",
+    "output_node": true,
+    "input": {
+      "required": {
+        "images": ["IMAGE"],
+        "filename_prefix": ["STRING", {"default": "ComfyUI"}]
+      },
+      "hidden": {
+        "prompt": "PROMPT",
+        "extra_pnginfo": "EXTRA_PNGINFO"
+      }
+    },
+    "output": [],
+    "output_name": [],
+    "output_is_list": []
+  }
+}

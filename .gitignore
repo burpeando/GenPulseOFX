@@ -1,0 +1,6 @@
+/build/
+/dist/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+/src/_split_describe.py
