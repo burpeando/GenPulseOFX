@@ -7,7 +7,7 @@
 
 [English](README.md) | [Español](README.es.md)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
+[![Licencia: MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
 ![Platform](https://img.shields.io/badge/Platform-Windows%2064--bit-0078D6)
 [![OpenFX](https://img.shields.io/badge/OpenFX-plugin-orange)](https://openeffects.org)
 
@@ -16,7 +16,7 @@
 [![Natron](https://img.shields.io/badge/Natron-2.5%20%7C%202.6-lightgrey)](https://natrongithub.github.io)
 [![DaVinci Resolve](https://img.shields.io/badge/DaVinci%20Resolve%20Free-21.0.4-red)](https://www.blackmagicdesign.com/products/davinciresolve)
 
-[![Download latest release](https://img.shields.io/github/v/release/burpeando/GenPulseOFX?label=Download%20latest%20release)](https://github.com/burpeando/GenPulseOFX/releases/latest)
+[![Descarga el úlitmo release](https://img.shields.io/github/v/release/burpeando/GenPulseOFX?label=Download%20latest%20release)](https://github.com/burpeando/GenPulseOFX/releases/latest)
 
 [![Invítame una cerveza](https://img.shields.io/badge/Buy%20me%20a-beer-yellow?logo=buymeacoffee&logoColor=white)](https://buymeacoffee.com/burp)
 
