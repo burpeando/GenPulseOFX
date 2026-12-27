@@ -1,8 +1,9 @@
 <p align="center">
   <img src="resources/studio.burp.genpulse.GenPulseNode.png" alt="Icono de GenPulseOFX" width="128">
+  <h1 align="center">GenPulse</h1>
 </p>
 
-<h1 align="center">GenPulse</h1>
+
 
 # GenPulse
 
