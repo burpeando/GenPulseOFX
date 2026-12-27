@@ -16,7 +16,7 @@
 [![Natron](https://img.shields.io/badge/Natron-2.5%20%7C%202.6-lightgrey)](https://natrongithub.github.io)
 [![DaVinci Resolve](https://img.shields.io/badge/DaVinci%20Resolve%20Free-21.0.4-red)](https://www.blackmagicdesign.com/products/davinciresolve)
 
-[![Downloads](https://img.shields.io/github/downloads/burpeando/GenPulseOFX/total?nocache=1)](https://github.com/burpeando/GenPulseOFX/releases)
+[![Download latest release](https://img.shields.io/github/v/release/burpeando/GenPulseOFX?label=Download%20latest%20release)](https://github.com/burpeando/GenPulseOFX/releases/latest)
 
 [![Invítame una cerveza](https://img.shields.io/badge/Buy%20me%20a-beer-yellow?logo=buymeacoffee&logoColor=white)](https://buymeacoffee.com/burp)
 
